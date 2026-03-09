@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DAM_Galeria</string>
+    <string name="titulo_galeria">GALERÍA DE FOTOS</string>
+    <string name="btn_cerrar">Cerrar</string>
+    <string name="error_carga">Error al cargar imagen</string>
+    <string name="cargando">Cargando...</string>
+</resources>
