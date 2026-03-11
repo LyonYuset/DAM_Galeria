@@ -21,13 +21,13 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Lista de 12 imágenes únicas y de alta calidad
+        // Lista de imagenes
         val listaFotos = listOf(
             "https://www.trecebits.com/wp-content/uploads/2019/03/google-fondo-blanco.webp", // Google logo
             "https://lluviadigital.com/wp-content/uploads/2023/09/amazon.webp", // Amazon logo
             "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000012332/ac4d1fc9824876ce756406f0525d50c57ded4b2a666f6dfe40a6ac5c3563fad9", // SMASH
             "https://i.pinimg.com/736x/17/0d/de/170dde5e545fe9323790cb6a34b8ee8a.jpg", // Kirby caguama
-            "https://fortnite.gg/img/items/18653/bg.jpg?3", // Brunionomars
+            "https://fortnite.gg/img/items/18653/bg.jpg?3", // Bruninomars
             "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiPAvXSUy3iwx8d-opd8BVYBH8NyF8JIVBCg&s", // La chona
             "https://static.wikia.nocookie.net/ssb/images/c/cb/Luigi_-_Super_Smash_Bros._Ultimate.png/revision/latest/thumbnail/width/360/height/450?cb=20180612204957", // Luigi
             "https://lachispa.mx/wp-content/uploads/2025/03/imagen_2025-03-18_113352241.png", // bad bunny
